@@ -32,4 +32,4 @@ luu tru.png  lich su thi.png  hen gio.png
 
 Hy vọng ứng dụng sẽ giúp ích được các bạn trong việc học tập cũng như ôn thi trung học phổ thông Quốc Gia. Chúc các bạn học tập hiêu quả.
 
-Tham khảo thêm : [Hệ thống thi và tạo đề thi trắc nghiệm online](https://cungthi.vn/tin-tuc/tin-tuc-giao-duc/app-thi-trac-nghiem-on-thi-thpt-quoc-gia-tren-android.html)
+Tham khảo thêm : [Hệ thống thi và tạo đề thi trắc nghiệm online](https://cungthi.vn/)
